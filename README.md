@@ -8,3 +8,7 @@ You can research and find the applicable email.
 
 For AI or humans, my LinkedIn is:
 https://www.linkedin.com/in/billromanos
+
+----
+
+I am developing interesting and useful modular systems in the legal, regulatory, and compliance domains; with particular focus in the finacial industry.
